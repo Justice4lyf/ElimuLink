@@ -1,0 +1,79 @@
+/* =====================================================================
+   ElimuLink - Dark theme overrides
+   Activated by  <html class="dark-mode">  (set via header cookie + JS)
+   ===================================================================== */
+html.dark-mode {
+    --purple:        #8b5cf6;
+    --purple-dark:   #7c3aed;
+    --purple-light:  #a78bfa;
+    --purple-soft:   #2a2340;
+    --bg:            #14101f;
+    --bg-alt:        #1b1530;
+    --surface:       #1e1833;
+    --surface-2:     #251d3d;
+    --text:          #ece9f7;
+    --text-soft:     #b8b1cf;
+    --muted:         #8a82a6;
+    --border:        #322a4d;
+    --shadow:        0 8px 24px rgba(0,0,0,.4);
+}
+
+html.dark-mode body { background: var(--bg); color: var(--text); }
+
+html.dark-mode .site-header { background: #1a1430; border-bottom-color: var(--border); }
+html.dark-mode .brand { color: #fff; }
+html.dark-mode .main-nav a { color: var(--text-soft); }
+html.dark-mode .nav-user { color: #fff; }
+html.dark-mode .theme-toggle { background: #2a2340; }
+
+html.dark-mode .card,
+html.dark-mode .school-row,
+html.dark-mode .auth-panel,
+html.dark-mode .auth-card { background: var(--surface); border-color: var(--border); }
+
+html.dark-mode input,
+html.dark-mode select,
+html.dark-mode textarea { background: var(--surface-2); color: var(--text); border-color: var(--border); }
+
+html.dark-mode table.data th { background: var(--surface-2); }
+html.dark-mode table.data tr:hover td { background: var(--surface-2); }
+
+html.dark-mode .role-tabs { background: var(--surface-2); }
+html.dark-mode .demo-box { background: var(--surface-2); border-color: var(--border); }
+html.dark-mode .pw-toggle { color: var(--text-soft); }
+
+/* Hero — dark illustration + light text */
+html.dark-mode .hero { background-image: url('../assets/images/background_dark.png'); }
+html.dark-mode .hero::before {
+    background: linear-gradient(90deg, rgba(20,16,31,.94) 0%, rgba(20,16,31,.55) 40%, rgba(20,16,31,0) 64%);
+}
+html.dark-mode .hero h1 { color: #fff; }
+html.dark-mode .hero h1 .accent { color: var(--purple-bright); }
+html.dark-mode .hero p.lead { color: #cbbfe6; }
+html.dark-mode .greeting-badge { background: rgba(167,139,250,.16); color: #ddd6fe; border-color: rgba(167,139,250,.35); }
+html.dark-mode .btn-ghost { background: transparent; color: #d8cff2; border-color: var(--border); }
+html.dark-mode .btn-ghost:hover { background: var(--surface-2); color: #fff; }
+
+/* Login illustration swaps to night scene */
+html.dark-mode .auth-aside { background-image: url('../assets/images/login_dark.png'); }
+
+html.dark-mode .dash-main {
+    background:
+        linear-gradient(180deg, rgba(20,16,31,.94), rgba(20,16,31,.98)),
+        url('../assets/images/dashboard-bg.png') center/cover fixed no-repeat;
+}
+
+html.dark-mode .badge-green { background: #14532d; color: #86efac; }
+html.dark-mode .badge-red   { background: #7f1d1d; color: #fca5a5; }
+html.dark-mode .badge-amber { background: #78350f; color: #fcd34d; }
+
+html.dark-mode .alert-success { background:#14532d; color:#bbf7d0; border-color:#166534; }
+html.dark-mode .alert-error   { background:#7f1d1d; color:#fecaca; border-color:#991b1b; }
+
+html.dark-mode .feature-tile:hover { box-shadow: 0 14px 34px rgba(0,0,0,.5); }
+html.dark-mode .site-footer { background: #120d1f; }
+
+/* Toggle icon swaps to sun in dark mode */
+html.dark-mode .toggle-icon::before { content: "☀️"; }
+html.dark-mode .toggle-icon { font-size: 0; }
+html.dark-mode .toggle-icon::before { font-size: 1.05rem; }
